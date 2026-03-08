@@ -1,0 +1,28 @@
+[2026-03-08T13:49:22.916+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: spotify_playlist_pipeline.generate_summary_report scheduled__2026-03-07T00:00:00+00:00 [queued]>
+[2026-03-08T13:49:22.930+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: spotify_playlist_pipeline.generate_summary_report scheduled__2026-03-07T00:00:00+00:00 [queued]>
+[2026-03-08T13:49:22.932+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-08T13:49:22.954+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): generate_summary_report> on 2026-03-07 00:00:00+00:00
+[2026-03-08T13:49:22.962+0000] {standard_task_runner.py:60} INFO - Started process 254 to run task
+[2026-03-08T13:49:22.970+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'spotify_playlist_pipeline', 'generate_summary_report', 'scheduled__2026-03-07T00:00:00+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/spotify_playlist_pipeline.py', '--cfg-path', '/tmp/tmp0u5p0fhy']
+[2026-03-08T13:49:22.975+0000] {standard_task_runner.py:88} INFO - Job 7: Subtask generate_summary_report
+[2026-03-08T13:49:23.091+0000] {task_command.py:423} INFO - Running <TaskInstance: spotify_playlist_pipeline.generate_summary_report scheduled__2026-03-07T00:00:00+00:00 [running]> on host bcd1f4817284
+[2026-03-08T13:49:23.456+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='akshatha' AIRFLOW_CTX_DAG_ID='spotify_playlist_pipeline' AIRFLOW_CTX_TASK_ID='generate_summary_report' AIRFLOW_CTX_EXECUTION_DATE='2026-03-07T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-07T00:00:00+00:00'
+[2026-03-08T13:49:23.502+0000] {logging_mixin.py:188} INFO - Summary report generated
+[2026-03-08T13:49:23.503+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-08T13:49:23.522+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=spotify_playlist_pipeline, task_id=generate_summary_report, execution_date=20260307T000000, start_date=20260308T134922, end_date=20260308T134923
+[2026-03-08T13:49:23.587+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-08T13:49:23.619+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-08T14:18:42.809+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: spotify_playlist_pipeline.generate_summary_report scheduled__2026-03-07T00:00:00+00:00 [queued]>
+[2026-03-08T14:18:42.833+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: spotify_playlist_pipeline.generate_summary_report scheduled__2026-03-07T00:00:00+00:00 [queued]>
+[2026-03-08T14:18:42.835+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-08T14:18:42.864+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): generate_summary_report> on 2026-03-07 00:00:00+00:00
+[2026-03-08T14:18:42.872+0000] {standard_task_runner.py:60} INFO - Started process 254 to run task
+[2026-03-08T14:18:42.883+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'spotify_playlist_pipeline', 'generate_summary_report', 'scheduled__2026-03-07T00:00:00+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/spotify_playlist_pipeline.py', '--cfg-path', '/tmp/tmpmd4cxdby']
+[2026-03-08T14:18:42.891+0000] {standard_task_runner.py:88} INFO - Job 7: Subtask generate_summary_report
+[2026-03-08T14:18:43.029+0000] {task_command.py:423} INFO - Running <TaskInstance: spotify_playlist_pipeline.generate_summary_report scheduled__2026-03-07T00:00:00+00:00 [running]> on host 9ea888afb453
+[2026-03-08T14:18:43.419+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='akshatha' AIRFLOW_CTX_DAG_ID='spotify_playlist_pipeline' AIRFLOW_CTX_TASK_ID='generate_summary_report' AIRFLOW_CTX_EXECUTION_DATE='2026-03-07T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-07T00:00:00+00:00'
+[2026-03-08T14:18:43.455+0000] {logging_mixin.py:188} INFO - Summary report generated
+[2026-03-08T14:18:43.457+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-08T14:18:43.471+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=spotify_playlist_pipeline, task_id=generate_summary_report, execution_date=20260307T000000, start_date=20260308T141842, end_date=20260308T141843
+[2026-03-08T14:18:43.541+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-08T14:18:43.612+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

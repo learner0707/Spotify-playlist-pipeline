@@ -1,14 +1,7 @@
-# Python
+# Python cache
 __pycache__/
 *.pyc
 
-# Airflow logs
-logs/
-airflow-docker/logs/
-
-# Local data (optional if required for submission)
-airflow-docker/data/
-
-# OS files
+# OS system files
 .DS_Store
 Thumbs.db

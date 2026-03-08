@@ -1,0 +1,14 @@
+
+Top 5 Popular Tracks
+           track_name    artist_name  popularity
+2     Blinding Lights     The Weeknd          98
+3        Shape of You     Ed Sheeran          97
+1           Tum Hi Ho   Arijit Singh          95
+49  Someone You Loved  Lewis Capaldi          94
+15          Sunflower    Post Malone          94
+
+Average Track Duration
+3.7136
+
+Most Frequent Artist
+Arijit Singh
